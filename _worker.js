@@ -1,4 +1,10 @@
 # ...
+[[kv_namespaces]]
+binding = "KV"
+id = "d53cbf5ef40941f888c75912dc24bd8b"
+# ...
+
+# ...
 [observability]
 enabled = false
 head_sampling_rate = 1
